@@ -43,6 +43,7 @@ tests/        pytest
 - Type hints en funciones nuevas.
 - Docstring de una línea en funciones públicas.
 - `pathlib.Path`, no concatenar rutas con strings.
+- Todas las funciones nuevas deben validar que los parámetros recibidos no sean `None` ni cadenas vacías.
 
 ## Tests
 
