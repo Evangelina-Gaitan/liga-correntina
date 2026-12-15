@@ -10,3 +10,10 @@
 El pedido está incompleto a propósito: descubrí qué falta decidir.
 
 Probar a mano: `python liga.py`
+
+
+## Implementación: Tabla de posiciones
+
+- Consulta SQL en `sql/tabla_posiciones.sql` y función `tabla_posiciones(base)` en `liga.py`.
+- Devuelve `(equipo, pj, pg, pe, pp, gf, gc, dg, pts)` ordenados por `pts DESC, dg DESC, gf DESC, equipo ASC`.
+- Ejecutar `python liga.py` para ver la tabla de posiciones por consola.
