@@ -17,6 +17,3 @@
 ## Resultado de pruebas
 - Unitarios (`python -m pytest -m "not e2e"`): 4 passed.
 - E2E (`python -m pytest -m e2e`): 2 passed.
-
-## Comentarios para la clase
-*(Escribí acá tu reflexión personal sobre qué te pareció trabajar con especificaciones antes de codificar o las dificultades con el entorno/agente).*
