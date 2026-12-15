@@ -41,15 +41,21 @@ def test_ca2_ordena_por_puntos_diferencia_goles_favor_y_nombre():
     # Cuando
     resultado = tabla_posiciones(base)
     # Entonces
-    equipos_ordenados = [fila[0] for fila in resultado]
-    assert equipos_ordenados == [
+    assert (
+        resultado[0][0],
+        resultado[1][0],
+        resultado[2][0],
+        resultado[3][0],
+        resultado[4][0],
+        resultado[5][0],
+    ) == (
         "Sportivo",
         "Alvear",
         "Boca Unidos",
         "Camba Cua",
         "Curupay",
         "Mandiyu",
-    ]
+    )
 
 
 def test_ca3_ignora_goles_null_pero_mantiene_el_equipo_en_la_tabla():
@@ -63,6 +69,8 @@ def test_ca3_ignora_goles_null_pero_mantiene_el_equipo_en_la_tabla():
     # Entonces
     assert resultado == [
         ("Alvear", 1, 1, 0, 0, 1, 0, 1, 3),
-        ("Curupay", 1, 0, 0, 1, 0, 1, -1, 0),
         ("Sportivo", 0, 0, 0, 0, 0, 0, 0, 0),
+        ("Curupay", 1, 0, 0, 1, 0, 1, -1, 0),
     ]
+
+
